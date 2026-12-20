@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release Check"
+  short_description: "Catch leaked keys, bad licences and missing credits"
+  default_prompt: "Use $release-check to audit my build for secrets, licences and credits before I publish it."

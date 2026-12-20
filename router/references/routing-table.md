@@ -109,6 +109,10 @@ part of the work comes up.
 | Concept skill | `says:` triggers | Pairs with (engine API skill) |
 |---------------|------------------|-------------------------------|
 | `create-game-assets` | art direction, style guide, sprite/sprite sheet, pixel art, tileset art, texture, icon, AI-generated art, fake transparency, Steam AI disclosure | engine importer/rendering skill; installed `imagegen` for raster generation when available |
+| `studio-resources` | which tool should make this, which model for this asset, paid service vs local model vs code, Meshy / PixelLab / ElevenLabs, ComfyUI, GPU memory, missing tool or API key | `create-game-assets` to produce; `asset-library-search` before generating generic pieces |
+| `style-from-references` | reference images, "look like these", art bible from references, palette from screenshots, "too AI-looking", check an asset against the style | `create-game-assets` (art-direction brief) / `game-visuals` |
+| `asset-library-search` | free model/texture/HDRI/sound, CC0, CC-BY, Poly Haven, ambientCG, Sketchfab, Poly Pizza, Freesound, "can I sell with this licence", credit line | `process-3d-assets` for downloaded models; `release-check` at the end |
+| `process-3d-assets` | generated or downloaded 3D model too heavy / wrong size / floating bits / no collision / bad pivot, retopology, decimate, bake, UCX colliders, Nanite vs low poly, GLB/FBX QA | engine import skill: `godot-3d-essentials` / `threejs-gltf-loading` / Unreal and Unity import |
 | `game-visuals` | lighting, “make it sparkle”, wet streets, color bleeding between surfaces, ray tracing, soft shadows, atmospheric depth, realistic vs stylized rendering | `godot-3d-essentials` / `threejs-materials-lighting` / `unreal-niagara` for a relevant API. For a known technical bug start with the matching specialist. |
 | `game-ai` | enemy/NPC AI, FSM/state machine, patrol and chase, steering, A* pathfinding, perception ("sees through walls"), stuck on corners, FSM vs BT vs utility vs GOAP choice | `unity-navmesh` / `unreal-behavior-trees` / Godot nav (`godot-nodes-scenes` + `godot-physics`) |
 | `ai-behavior-trees-utility-ai` | behavior tree code (engine-neutral), blackboard, reactive composites, selector/sequence/parallel, decorator, utility AI, response curve, consideration, AI restarts its action every frame or flip-flops | `game-ai` (model choice) / `unreal-behavior-trees` (UE BT, EQS, StateTree assets) |
@@ -152,6 +156,10 @@ gives no detail.
 | `prototype-fast` | "prototype this", "just get something playable to test an idea", "rough it in", "is this fun", greybox a mechanic, keep or kill the prototype |
 | `steam-publish` | publish on Steam, SteamPipe, depots, `app_build` `.vdf`, `steamcmd` upload, ContentBuilder, beta branch, SetLive, store review, Coming Soon, Steam Deck Verified, "Failed to get application info"; `steam_appid.txt` |
 | `itch-publish` | upload to itch, `butler push`, channels, HTML5 game downloads instead of playing, blank or 403 web build, "invalid target", `--userversion`; `.itch.toml` |
+| `studio-setup` | "set up", "run setup", configure services / tools / local models, first asset work with no studio-resources file, new subscription, new GPU, API key not set |
+| `game-playtest` | playtest a Godot or desktop build, scripted inputs with screenshots, "does it start and respond", engine errors, hitches and FPS, Unreal editor over MCP, packaged `.exe` smoke test; `project.godot`, `*.uproject` |
+| `release-check` | "safe to release?", leaked API key or token, `.env` in the build, licence audit, credits owed, non-commercial asset, AI disclosure list, before uploading or making a repository public |
+| `fresh-eyes-review` | independent review, second opinion, separate agent plays the game cold, QA pass at a milestone, art-direction check against the style, review a large diff |
 | `game-docs` | GDD, game design doc, spec out / write up a feature, update or sync the GDD or design docs, record a design decision, split a GDD into features; an existing GDD (`GDD.md`, `features/*/design.md`). Only when asked for docs or a GDD already exists, never for a plain "make a game" |
 
 ## Keyword traps with no owner

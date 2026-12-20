@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fresh-Eyes Review"
+  short_description: "Independent QA, art or code review by another agent"
+  default_prompt: "Use $fresh-eyes-review to have a separate agent play my game cold and report what breaks."

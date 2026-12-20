@@ -1,0 +1,4 @@
+interface:
+  display_name: "Studio Resources"
+  short_description: "Pick the right service, model or library for an asset"
+  default_prompt: "Use $studio-resources to choose how to make this asset from the tools and services I have."

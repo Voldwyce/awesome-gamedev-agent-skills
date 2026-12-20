@@ -1,6 +1,8 @@
 {
   "name": "awesome-gamedev-agent-skills",
-  "owner": { "name": "gamedev-skills" },
+  "owner": {
+    "name": "gamedev-skills"
+  },
   "metadata": {
     "description": "Make your first game with Game Loop or improve an existing project with skills for 12 engines, game design and publishing."
   },
@@ -8,7 +10,7 @@
     {
       "name": "gamedev",
       "source": "./",
-      "description": "Everything: the master router plus all 82 game-dev skills across every engine, discipline, genre, and workflow.",
+      "description": "Everything: the master router plus all 90 game-dev skills across every engine, discipline, genre, and workflow.",
       "strict": false,
       "skills": [
         "./router",
@@ -93,7 +95,15 @@
         "./skills/workflows/prototype-fast",
         "./skills/workflows/steam-publish",
         "./skills/workflows/itch-publish",
-        "./skills/workflows/game-docs"
+        "./skills/workflows/game-docs",
+        "./skills/disciplines/studio-resources",
+        "./skills/disciplines/style-from-references",
+        "./skills/disciplines/process-3d-assets",
+        "./skills/disciplines/asset-library-search",
+        "./skills/workflows/game-playtest",
+        "./skills/workflows/release-check",
+        "./skills/workflows/fresh-eyes-review",
+        "./skills/workflows/studio-setup"
       ]
     },
     {
@@ -236,7 +246,11 @@
         "./skills/disciplines/game-ui-ux",
         "./skills/disciplines/camera-systems",
         "./skills/disciplines/performance-optimization",
-        "./skills/disciplines/ai-behavior-trees-utility-ai"
+        "./skills/disciplines/ai-behavior-trees-utility-ai",
+        "./skills/disciplines/studio-resources",
+        "./skills/disciplines/style-from-references",
+        "./skills/disciplines/process-3d-assets",
+        "./skills/disciplines/asset-library-search"
       ]
     },
     {
@@ -267,7 +281,11 @@
         "./skills/workflows/prototype-fast",
         "./skills/workflows/steam-publish",
         "./skills/workflows/itch-publish",
-        "./skills/workflows/game-docs"
+        "./skills/workflows/game-docs",
+        "./skills/workflows/game-playtest",
+        "./skills/workflows/release-check",
+        "./skills/workflows/fresh-eyes-review",
+        "./skills/workflows/studio-setup"
       ]
     }
   ]

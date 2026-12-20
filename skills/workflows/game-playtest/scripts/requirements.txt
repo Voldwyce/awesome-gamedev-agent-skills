@@ -1,0 +1,3 @@
+# Only for desktop_playtest.py. godot_playtest.py needs nothing beyond Python.
+mss>=9
+pynput>=1.7

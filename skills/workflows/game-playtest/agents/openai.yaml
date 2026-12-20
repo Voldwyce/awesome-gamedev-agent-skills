@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Playtest"
+  short_description: "Play a desktop build with scripted input and screenshots"
+  default_prompt: "Use $game-playtest to play my game, check it responds and show me what broke."

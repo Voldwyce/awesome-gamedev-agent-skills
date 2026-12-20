@@ -1,0 +1,28 @@
+{
+  "services": [
+    {"name": "Meshy", "use": "3D models, rigging, preset animations", "key_env": "MESHY_API_KEY", "ask_before_spending": true},
+    {"name": "PixelLab", "use": "pixel-art characters, tilesets, UI", "key_env": "PIXELLAB_API_KEY", "ask_before_spending": true},
+    {"name": "ElevenLabs", "use": "voices, sound effects", "key_env": "ELEVENLABS_API_KEY", "ask_before_spending": true}
+  ],
+  "local_models": [
+    {"name": "FLUX.2 klein 9B (FP8)", "use": "concept art and reference sheets", "runs_in": "ComfyUI"},
+    {"name": "ACE-Step 1.5", "use": "music", "runs_in": "ComfyUI"}
+  ],
+  "routes": [
+    {"asset": "Hero and main enemies (3D)", "first": "Meshy", "fallback": "local 3D model, then ask"},
+    {"asset": "Props and background (3D)", "first": "free library", "fallback": "local 3D model or Blender by code"},
+    {"asset": "Pixel-art characters", "first": "PixelLab", "fallback": "local pixel model, cleaned in Aseprite"},
+    {"asset": "Concept art", "first": "FLUX.2 klein 9B (local)", "fallback": "ask"},
+    {"asset": "Character voices", "first": "ElevenLabs", "fallback": "local TTS for minor characters"},
+    {"asset": "Music", "first": "ACE-Step 1.5 (local)", "fallback": "ElevenLabs for the main theme"}
+  ],
+  "engines": ["Godot 4", "Unreal 5"],
+  "tools": {"blender": "C:/Program Files/Blender Foundation/Blender 5.3/blender.exe"},
+  "comfy_url": "http://127.0.0.1:8188",
+  "models_dir": "D:/ComfyUI/models",
+  "rules": [
+    "Tell me the cost and wait for a yes before any paid call.",
+    "Search free libraries before generating generic props, textures and sounds.",
+    "Licences do not matter for prototypes; for a game I sell, only use what may be sold."
+  ]
+}

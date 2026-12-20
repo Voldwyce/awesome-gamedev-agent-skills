@@ -13,3 +13,17 @@ Game engine, framework, and platform names referenced in this repository
 three.js, Babylon.js, Bevy, GameMaker, LÖVE, and MonoGame) are trademarks of
 their respective owners and are used for identification and descriptive purposes
 only. Their use does not imply any affiliation with or endorsement by those owners.
+
+Studio kit (additions in the Voldwyce fork)
+
+The skills studio-resources, style-from-references, asset-library-search,
+process-3d-assets, game-playtest, release-check and fresh-eyes-review were added in
+this fork. Unlike the skills above, some of their scripts are adapted from other
+projects:
+
+- skills/disciplines/process-3d-assets/scripts/blender/ and
+  skills/workflows/game-playtest/scripts/godot/ are adapted from earlier work by the
+  fork's author, Copyright 2026 Voldwyce, MIT License.
+- skills/disciplines/process-3d-assets/scripts/blender/third_party/blender-asset-qa/
+  is from blender-skills, Copyright 2026 EL4CTEO, MIT License (see the LICENSE file
+  in that folder).

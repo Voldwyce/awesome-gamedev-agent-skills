@@ -5,6 +5,17 @@ and releases use [semantic versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- **Studio kit (this fork).** Eight skills for making a game with what one studio already has:
+  `studio-setup` (a first-run interview that records services, tools, local models, a tool per
+  asset type and spending rules), `studio-resources` (applies that setup to each asset), `style-from-references`
+  (art direction measured from reference images), `asset-library-search` (free libraries
+  filtered by licence), `process-3d-assets` (Blender clean-up, optional retopology, collision,
+  QA and engine export with no fixed polygon budget), `game-playtest` (Godot scripted play,
+  any desktop executable, Unreal over MCP), `release-check` (secrets, licences, credits, AI
+  disclosure) and `fresh-eyes-review` (independent review by a separate agent). The catalog now has 90 skills plus the router.
+
 ## [3.1.0] - 2026-12-20 — Skills start on their own
 
 ### Changed

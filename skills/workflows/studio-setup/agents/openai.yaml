@@ -1,0 +1,4 @@
+interface:
+  display_name: "Studio Setup"
+  short_description: "Record your services, tools, models and spending rules"
+  default_prompt: "Use $studio-setup to ask me which services, tools and local models I have and set them up."

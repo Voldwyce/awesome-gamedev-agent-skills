@@ -1,0 +1,4 @@
+interface:
+  display_name: "Process 3D Assets"
+  short_description: "Clean, scale, collide and export 3D models for an engine"
+  default_prompt: "Use $process-3d-assets to make this generated 3D model ready for my engine and check it."

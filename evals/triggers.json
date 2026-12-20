@@ -3609,5 +3609,293 @@
     "prompt": "Who advances to the last round of a double elimination tournament with eight teams? Explain the bracket.",
     "expected": [],
     "kind": "none"
+  },
+  {
+    "id": "studio-resources.s1",
+    "prompt": "the boss needs a 3d model. given what i pay for and what runs on this pc, what should make it?",
+    "expected": [
+      "studio-resources"
+    ],
+    "kind": "should",
+    "notes": "should-trigger studio-resources. choose a route for one asset from the recorded setup"
+  },
+  {
+    "id": "studio-resources.s2",
+    "prompt": "should the background props come from pixellab or a local model or just be drawn in code? i dont want to burn credits on filler",
+    "expected": [
+      "studio-resources"
+    ],
+    "kind": "should",
+    "notes": "should-trigger studio-resources. paid vs local vs code choice"
+  },
+  {
+    "id": "studio-resources.s3",
+    "prompt": "comfyui keeps saying the model wont fit. which of my local models can this gpu even run for concept art",
+    "expected": [
+      "studio-resources"
+    ],
+    "kind": "should",
+    "notes": "should-trigger studio-resources. GPU memory vs local models"
+  },
+  {
+    "id": "studio-resources.nm",
+    "prompt": "my godot export fails with 'no export template found', what am i missing on this machine",
+    "expected": [
+      "godot-export"
+    ],
+    "kind": "near-miss",
+    "notes": "near-miss for studio-resources. missing tool, but it is a Godot export problem"
+  },
+  {
+    "id": "style-from-references.s1",
+    "prompt": "i dropped 6 screenshots in references/ from games i love. build the art direction from those, palette and all",
+    "expected": [
+      "style-from-references"
+    ],
+    "kind": "should",
+    "notes": "should-trigger style-from-references. art direction from reference images"
+  },
+  {
+    "id": "style-from-references.s2",
+    "prompt": "everything you generate looks like generic ai art. i want it to look like these three images instead, how do we pin that down",
+    "expected": [
+      "style-from-references"
+    ],
+    "kind": "should",
+    "notes": "should-trigger style-from-references. too-AI look, tie style to references"
+  },
+  {
+    "id": "style-from-references.s3",
+    "prompt": "does this new enemy sprite actually match the look we agreed from the reference board or has it drifted",
+    "expected": [
+      "style-from-references"
+    ],
+    "kind": "should",
+    "notes": "should-trigger style-from-references. check an asset against the measured style"
+  },
+  {
+    "id": "style-from-references.nm",
+    "prompt": "make the cave scene feel colder and wetter, more blue in the shadows",
+    "expected": [
+      "game-visuals"
+    ],
+    "kind": "near-miss",
+    "notes": "near-miss for style-from-references. about a look, but it is lighting an existing scene"
+  },
+  {
+    "id": "asset-library-search.s1",
+    "prompt": "is there a free cc0 wooden barrel model i can just use instead of generating one",
+    "expected": [
+      "asset-library-search"
+    ],
+    "kind": "should",
+    "notes": "should-trigger asset-library-search. free model search by licence"
+  },
+  {
+    "id": "asset-library-search.s2",
+    "prompt": "need a door creak and a couple of footstep sounds, free ones i can ship in a paid game",
+    "expected": [
+      "asset-library-search"
+    ],
+    "kind": "should",
+    "notes": "should-trigger asset-library-search. sound effects with a sellable licence"
+  },
+  {
+    "id": "asset-library-search.s3",
+    "prompt": "found a texture pack thats CC BY-NC, can i use it in a game im selling on steam? and what do i have to credit",
+    "expected": [
+      "asset-library-search"
+    ],
+    "kind": "should",
+    "notes": "should-trigger asset-library-search. licence question and credit line"
+  },
+  {
+    "id": "asset-library-search.nm",
+    "prompt": "generate a cohesive set of 12 inventory icons in my game's pixel style",
+    "expected": [
+      "create-game-assets"
+    ],
+    "kind": "near-miss",
+    "notes": "near-miss for asset-library-search. assets, but generating a family rather than finding existing ones"
+  },
+  {
+    "id": "process-3d-assets.s1",
+    "prompt": "this meshy model is 400k triangles, sits sideways and has little floating bits. make it usable in godot",
+    "expected": [
+      "process-3d-assets"
+    ],
+    "kind": "should",
+    "notes": "should-trigger process-3d-assets. heavy generated model clean-up"
+  },
+  {
+    "id": "process-3d-assets.s2",
+    "prompt": "my glb imports tiny and the pivot is in a corner, plus it needs a simple collision shape for unreal",
+    "expected": [
+      "process-3d-assets"
+    ],
+    "kind": "should",
+    "notes": "should-trigger process-3d-assets. scale, pivot and UCX collision"
+  },
+  {
+    "id": "process-3d-assets.s3",
+    "prompt": "run a qa pass on these fbx props, i think some have flipped normals and overlapping faces",
+    "expected": [
+      "process-3d-assets"
+    ],
+    "kind": "should",
+    "notes": "should-trigger process-3d-assets. mesh QA"
+  },
+  {
+    "id": "process-3d-assets.nm",
+    "prompt": "my glb loads black in three.js and the textures look washed out",
+    "expected": [
+      "threejs-gltf-loading"
+    ],
+    "kind": "near-miss",
+    "notes": "near-miss for process-3d-assets. a GLB problem, but it is three.js loading and colour space"
+  },
+  {
+    "id": "game-playtest.s1",
+    "prompt": "play my godot game for a bit, press jump a few times and show me screenshots of what happens",
+    "expected": [
+      "game-playtest"
+    ],
+    "kind": "should",
+    "notes": "should-trigger game-playtest. Godot scripted playtest"
+  },
+  {
+    "id": "game-playtest.s2",
+    "prompt": "i packaged the unreal build to an exe. can you check it actually starts, gets past the menu and doesnt spam errors",
+    "expected": [
+      "game-playtest"
+    ],
+    "kind": "should",
+    "notes": "should-trigger game-playtest. desktop executable smoke test"
+  },
+  {
+    "id": "game-playtest.s3",
+    "prompt": "after your last change the game stutters when enemies spawn. replay the same route and measure the hitches",
+    "expected": [
+      "game-playtest"
+    ],
+    "kind": "should",
+    "notes": "should-trigger game-playtest. replay a route and measure frame timings"
+  },
+  {
+    "id": "game-playtest.nm",
+    "prompt": "playtest my phaser game in the browser and check the score goes up when i grab a coin",
+    "expected": [
+      "web-game-playtest"
+    ],
+    "kind": "near-miss",
+    "notes": "near-miss for game-playtest. playtesting, but a browser game"
+  },
+  {
+    "id": "release-check.s1",
+    "prompt": "about to make the repo public and upload the build. can you check i havent left any api keys or junk in there",
+    "expected": [
+      "release-check"
+    ],
+    "kind": "should",
+    "notes": "should-trigger release-check. secret and stray-file scan"
+  },
+  {
+    "id": "release-check.s2",
+    "prompt": "which of my assets do i need to credit, and is anything in here not allowed in a game i sell",
+    "expected": [
+      "release-check"
+    ],
+    "kind": "should",
+    "notes": "should-trigger release-check. licence and credit audit"
+  },
+  {
+    "id": "release-check.s3",
+    "prompt": "steam is asking about ai generated content. list what in my game was ai made and with what",
+    "expected": [
+      "release-check"
+    ],
+    "kind": "should",
+    "notes": "should-trigger release-check. AI disclosure list from the manifest"
+  },
+  {
+    "id": "release-check.nm",
+    "prompt": "steamcmd says 'Failed to get application info' when i upload my depot",
+    "expected": [
+      "steam-publish"
+    ],
+    "kind": "near-miss",
+    "notes": "near-miss for release-check. release time, but it is the Steam upload itself"
+  },
+  {
+    "id": "fresh-eyes-review.s1",
+    "prompt": "before i see it, have a separate agent play the game cold and tell me what a new player would trip on",
+    "expected": [
+      "fresh-eyes-review"
+    ],
+    "kind": "should",
+    "notes": "should-trigger fresh-eyes-review. independent QA pass"
+  },
+  {
+    "id": "fresh-eyes-review.s2",
+    "prompt": "get a second opinion from another agent on whether these new sprites fit our style, dont let it see your notes",
+    "expected": [
+      "fresh-eyes-review"
+    ],
+    "kind": "should",
+    "notes": "should-trigger fresh-eyes-review. independent art-direction review"
+  },
+  {
+    "id": "fresh-eyes-review.s3",
+    "prompt": "this refactor touched 40 files. spin up a reviewer that only gets the diff and the intent",
+    "expected": [
+      "fresh-eyes-review"
+    ],
+    "kind": "should",
+    "notes": "should-trigger fresh-eyes-review. independent code review"
+  },
+  {
+    "id": "fresh-eyes-review.nm",
+    "prompt": "write unit tests for my inventory class in gdscript and run them headless",
+    "expected": [
+      "godot-gdscript-headless-testing"
+    ],
+    "kind": "near-miss",
+    "notes": "near-miss for fresh-eyes-review. checking work, but it is writing Godot tests"
+  },
+  {
+    "id": "studio-setup.s1",
+    "prompt": "run setup. i want you to ask me what services i pay for and which local models i have so you stop guessing",
+    "expected": [
+      "studio-setup"
+    ],
+    "kind": "should",
+    "notes": "should-trigger studio-setup. explicit setup request"
+  },
+  {
+    "id": "studio-setup.s2",
+    "prompt": "i just subscribed to pixellab and swapped my gpu for a 5080, update what you know about my tools",
+    "expected": [
+      "studio-setup"
+    ],
+    "kind": "should",
+    "notes": "should-trigger studio-setup. setup changed: new subscription and GPU"
+  },
+  {
+    "id": "studio-setup.s3",
+    "prompt": "first time using this for a game. before we make any art can we configure meshy, elevenlabs and my comfyui models once",
+    "expected": [
+      "studio-setup"
+    ],
+    "kind": "should",
+    "notes": "should-trigger studio-setup. first-run configuration of services and models"
+  },
+  {
+    "id": "studio-setup.nm",
+    "prompt": "set up a new godot project with a player scene and input map for a platformer",
+    "expected": [
+      "godot-nodes-scenes"
+    ],
+    "kind": "near-miss",
+    "notes": "near-miss for studio-setup. 'set up', but it is a Godot project, not the studio's tools. AMBIGUOUS: game-loop or platformer could also claim it"
   }
 ]

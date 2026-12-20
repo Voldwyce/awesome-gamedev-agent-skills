@@ -1,0 +1,4 @@
+interface:
+  display_name: "Asset Library Search"
+  short_description: "Find free assets you may sell with, plus credit lines"
+  default_prompt: "Use $asset-library-search to find a free, sellable asset for this before generating one."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Style From References"
+  short_description: "Turn reference images into a measurable art direction"
+  default_prompt: "Use $style-from-references to build my game's art direction from the images in references/."

@@ -22,6 +22,11 @@ wants to hear what they can play. Describe the result in their terms.
 | “Make this cave feel damp”, “I want sparkles” or other art direction for an existing scene | `game-visuals` for the look. Use `create-game-assets` for new art files. |
 | A single feature, bug or concept | Start with the closest specialist. Coding a frame loop, looping music and fixing one jump are ordinary focused tasks. |
 | “Playtest my browser game” | `web-game-playtest`, including custom Canvas and offline HTML. |
+| “Play my Godot, Unreal or desktop build and tell me what breaks” | `game-playtest`. |
+| “Set up my tools”, “configure my services and models” | `studio-setup`: a short interview, run once. |
+| Making or sourcing an asset: “generate a model”, “find a free texture”, “which tool should make this” | `studio-resources` first for what this studio has (it offers `studio-setup` the first time), then `asset-library-search` for generic pieces, `create-game-assets` to produce, `process-3d-assets` for a 3D model. |
+| “I want it to look like these images” | `style-from-references`. |
+| “Is this safe to release?”, credits, licences | `release-check`, then the store skill. |
 | One rough experiment to test a mechanic | `prototype-fast`. Use `game-jam` for a jam's deadline or rules. |
 | Shipping or documentation | `steam-publish` or `itch-publish` for the named store. `game-docs` for a requested design document or an existing one that needs updating. |
 
@@ -127,11 +132,12 @@ Names only, for hosts that hide or cut descriptions. Open the one that fits by n
 - **Disciplines:** `game-visuals`, `create-game-assets`, `game-feel`, `camera-systems`,
   `input-systems`, `physics-tuning`, `level-design`, `game-ui-ux`, `audio-design`,
   `shader-programming`, `game-ai`, `ai-behavior-trees-utility-ai`, `procedural-gen`,
-  `dialogue-systems`, `save-systems`, `performance-optimization`
+  `dialogue-systems`, `save-systems`, `performance-optimization`, `studio-resources`,
+  `style-from-references`, `asset-library-search`, `process-3d-assets`
 - **Genres:** `platformer`, `roguelike`, `rpg`, `fps-shooter`, `tower-defense`, `card-game`,
   `visual-novel`, `survival-crafting`, `puzzle`
 - **Workflows:** `game-loop`, `prototype-fast`, `game-jam`, `game-docs`, `steam-publish`,
-  `itch-publish`
+  `itch-publish`, `game-playtest`, `release-check`, `fresh-eyes-review`, `studio-setup`
 
 ## Use what's available
 

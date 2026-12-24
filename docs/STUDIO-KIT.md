@@ -16,6 +16,7 @@ tu GPU. Las skills originales no se han tocado.
 | [`game-playtest`](../skills/workflows/game-playtest/SKILL.md) | Jugar el juego con pasos guionizados y capturas: Godot, cualquier ejecutable y Unreal por MCP |
 | [`release-check`](../skills/workflows/release-check/SKILL.md) | Claves olvidadas, licencias, créditos y lista de contenido hecho con IA antes de publicar |
 | [`fresh-eyes-review`](../skills/workflows/fresh-eyes-review/SKILL.md) | Revisión independiente por otro agente: QA, dirección de arte o código |
+| [`production-checkpoints`](../skills/workflows/production-checkpoints/SKILL.md) | Qué dejar decidido en cada fase antes de construir más: prueba de la cadena, idea, prototipo feo, personajes, presupuestos |
 
 ## Puesta en marcha con Codex
 

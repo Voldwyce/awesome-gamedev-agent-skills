@@ -3,7 +3,7 @@
 <a href="#game-loop">
   <picture>
     <source media="(max-width: 600px)" srcset="docs/assets/awesome-gamedev-mobile.jpg">
-    <img src="docs/assets/awesome-gamedev.jpg" width="100%" alt="Awesome GameDev Agent Skills for Claude Code, Codex and Cursor. 90 skills, 12 engines, one install. Game Loop mockups of a lunar expedition, a downhill race and snowboarding.">
+    <img src="docs/assets/awesome-gamedev.jpg" width="100%" alt="Awesome GameDev Agent Skills for Claude Code, Codex and Cursor. 91 skills, 12 engines, one install. Game Loop mockups of a lunar expedition, a downhill race and snowboarding.">
   </picture>
 </a>
 
@@ -11,7 +11,7 @@
 
 **Make games with your AI coding agent.** Describe a whole game or just how a jump should
 feel. The [router](#how-the-router-picks-skills) picks what your project needs from
-[90 skills across 12 engines](#catalog): Godot, Unity, Unreal, Bevy, Phaser, three.js,
+[91 skills across 12 engines](#catalog): Godot, Unity, Unreal, Bevy, Phaser, three.js,
 Roblox and more. The skills work in Claude Code, Codex, Cursor, GitHub Copilot, Gemini CLI
 and [other agents](#agent-compatibility).
 
@@ -59,7 +59,7 @@ Open-source game development skills for AI coding agents. Created and maintained
 [![skills.sh installs](https://skills.sh/b/gamedev-skills/awesome-gamedev-agent-skills)](https://skills.sh/gamedev-skills/awesome-gamedev-agent-skills)
 [![Engines checked](https://img.shields.io/badge/engines%20checked-2026--12--16-brightgreen)](docs/VERSION-SUPPORT.md)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-90%20%2B%20router-brightgreen)](skills/)
+[![Skills](https://img.shields.io/badge/skills-91%20%2B%20router-brightgreen)](skills/)
 [![Format](https://img.shields.io/badge/format-Agent%20Skills-informational)](docs/SKILL-FORMAT.md)
 [![Last commit](https://img.shields.io/github/last-commit/gamedev-skills/awesome-gamedev-agent-skills)](https://github.com/gamedev-skills/awesome-gamedev-agent-skills/commits/main)
 [![Sponsor](https://img.shields.io/badge/sponsor-this%20project-ea4aaa)](#sponsors)
@@ -268,7 +268,7 @@ tests inside the Unity Editor, Unreal Editor or Roblox Studio.
 
 ## Catalog
 
-90 skills across 9 categories — each links to its `SKILL.md` below. Engine versions
+91 skills across 9 categories — each links to its `SKILL.md` below. Engine versions
 are in the [version guide](docs/VERSION-SUPPORT.md).
 
 ### Engines
@@ -411,6 +411,7 @@ Genre guides that build on the engine and discipline skills instead of repeating
 | [`game-playtest`](skills/workflows/game-playtest/SKILL.md) | Play a Godot project, any desktop executable or the Unreal Editor with scripted input, screenshots and frame timings |
 | [`release-check`](skills/workflows/release-check/SKILL.md) | Leaked keys, stray files, licences that block selling, missing credits, AI-disclosure list |
 | [`fresh-eyes-review`](skills/workflows/fresh-eyes-review/SKILL.md) | Independent QA, art-direction or code review by a separate agent |
+| [`production-checkpoints`](skills/workflows/production-checkpoints/SKILL.md) | What to settle at each phase before building more: health check, idea, ugly prototype, character pipeline, budgets |
 
 ## Agent compatibility
 
@@ -465,7 +466,7 @@ func _physics_process(delta: float) -> void:
 ## Repository layout
 
 ```
-skills/        90 specialized skills, grouped by engine / discipline / genre / workflow
+skills/        91 specialized skills, grouped by engine / discipline / genre / workflow
 router/        the master router skill (+ references/)
 docs/          authoring standard, installation, compatibility
 evals/         routing tests and results

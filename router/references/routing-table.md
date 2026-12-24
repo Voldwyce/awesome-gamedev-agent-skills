@@ -160,6 +160,7 @@ gives no detail.
 | `game-playtest` | playtest a Godot or desktop build, scripted inputs with screenshots, "does it start and respond", engine errors, hitches and FPS, Unreal editor over MCP, packaged `.exe` smoke test; `project.godot`, `*.uproject` |
 | `release-check` | "safe to release?", leaked API key or token, `.env` in the build, licence audit, credits owed, non-commercial asset, AI disclosure list, before uploading or making a repository public |
 | `fresh-eyes-review` | independent review, second opinion, separate agent plays the game cold, QA pass at a milestone, art-direction check against the style, review a large diff |
+| `production-checkpoints` | what to settle before the next phase, starting a new game with an agent, health check of the tool chain, idea as context plus mechanic, before producing characters, how to decide a polygon budget |
 | `game-docs` | GDD, game design doc, spec out / write up a feature, update or sync the GDD or design docs, record a design decision, split a GDD into features; an existing GDD (`GDD.md`, `features/*/design.md`). Only when asked for docs or a GDD already exists, never for a plain "make a game" |
 
 ## Keyword traps with no owner

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Production Checkpoints"
+  short_description: "What to settle at each phase before building more"
+  default_prompt: "Use $production-checkpoints to check what we should settle before starting this phase of my game."

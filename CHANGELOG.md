@@ -14,7 +14,11 @@ and releases use [semantic versioning](https://semver.org/).
   filtered by licence), `process-3d-assets` (Blender clean-up, optional retopology, collision,
   QA and engine export with no fixed polygon budget), `game-playtest` (Godot scripted play,
   any desktop executable, Unreal over MCP), `release-check` (secrets, licences, credits, AI
-  disclosure) and `fresh-eyes-review` (independent review by a separate agent). The catalog now has 90 skills plus the router.
+  disclosure) and `fresh-eyes-review` (independent review by a separate agent).
+- **`production-checkpoints`.** What to settle on entering each phase of a game made with an agent:
+  tool-chain health check, the idea as context plus mechanic, an ugly core-loop prototype before
+  art, briefing and reviewing the agent, the character and prop pipeline from approved views,
+  and the questions that decide a triangle budget. The catalog now has 91 skills plus the router.
 
 ## [3.1.0] - 2026-12-20 — Skills start on their own
 

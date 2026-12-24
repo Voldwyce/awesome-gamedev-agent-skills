@@ -137,7 +137,7 @@ Names only, for hosts that hide or cut descriptions. Open the one that fits by n
 - **Genres:** `platformer`, `roguelike`, `rpg`, `fps-shooter`, `tower-defense`, `card-game`,
   `visual-novel`, `survival-crafting`, `puzzle`
 - **Workflows:** `game-loop`, `prototype-fast`, `game-jam`, `game-docs`, `steam-publish`,
-  `itch-publish`, `game-playtest`, `release-check`, `fresh-eyes-review`, `studio-setup`
+  `itch-publish`, `game-playtest`, `release-check`, `fresh-eyes-review`, `studio-setup`, `production-checkpoints`
 
 ## Use what's available
 

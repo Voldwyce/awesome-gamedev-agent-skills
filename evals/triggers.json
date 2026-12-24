@@ -3897,5 +3897,41 @@
     ],
     "kind": "near-miss",
     "notes": "near-miss for studio-setup. 'set up', but it is a Godot project, not the studio's tools. AMBIGUOUS: game-loop or platformer could also claim it"
+  },
+  {
+    "id": "production-checkpoints.s1",
+    "prompt": "im about to start a new unreal game with codex. before we build anything, what should we have decided and checked first?",
+    "expected": [
+      "production-checkpoints"
+    ],
+    "kind": "should",
+    "notes": "should-trigger production-checkpoints. entering setup/idea phase"
+  },
+  {
+    "id": "production-checkpoints.s2",
+    "prompt": "we're moving on to making the main character next. what do we need settled before you start modelling her?",
+    "expected": [
+      "production-checkpoints"
+    ],
+    "kind": "should",
+    "notes": "should-trigger production-checkpoints. character phase checkpoints"
+  },
+  {
+    "id": "production-checkpoints.s3",
+    "prompt": "someone told me characters should be 100k polys. how do we decide the right polygon budget for our game?",
+    "expected": [
+      "production-checkpoints"
+    ],
+    "kind": "should",
+    "notes": "should-trigger production-checkpoints. deciding a budget, not reducing a mesh"
+  },
+  {
+    "id": "production-checkpoints.nm",
+    "prompt": "build me a quick greybox to see if this grappling hook mechanic is fun",
+    "expected": [
+      "prototype-fast"
+    ],
+    "kind": "near-miss",
+    "notes": "near-miss for production-checkpoints. prototype phase, but it is building the prototype"
   }
 ]

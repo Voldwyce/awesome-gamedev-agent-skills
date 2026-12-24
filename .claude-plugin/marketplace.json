@@ -10,7 +10,7 @@
     {
       "name": "gamedev",
       "source": "./",
-      "description": "Everything: the master router plus all 90 game-dev skills across every engine, discipline, genre, and workflow.",
+      "description": "Everything: the master router plus all 91 game-dev skills across every engine, discipline, genre, and workflow.",
       "strict": false,
       "skills": [
         "./router",
@@ -103,6 +103,7 @@
         "./skills/workflows/game-playtest",
         "./skills/workflows/release-check",
         "./skills/workflows/fresh-eyes-review",
+        "./skills/workflows/production-checkpoints",
         "./skills/workflows/studio-setup"
       ]
     },
@@ -285,6 +286,7 @@
         "./skills/workflows/game-playtest",
         "./skills/workflows/release-check",
         "./skills/workflows/fresh-eyes-review",
+        "./skills/workflows/production-checkpoints",
         "./skills/workflows/studio-setup"
       ]
     }
